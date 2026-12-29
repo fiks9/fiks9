@@ -1,32 +1,26 @@
-# Hi, I'm Dmytro
+# Dmytro Varunok
 
-I'm a freelance full-stack developer from Ukraine, working on focused tasks and ongoing development for regular clients.
-I help businesses build web apps, connect their tools and keep projects running.
+**Full-stack engineer** · Lviv, Ukraine
 
-```js
-const dmytro = {
-  role: "Freelance Full-Stack Developer",
-  location: "Ukraine",
-  languages: ["Python", "Go"],
-  focus: ["Web apps", "APIs & integrations", "Automation"],
-  stack: ["React", "PostgreSQL", "SQLite", "WordPress"],
-  tools: ["Docker"],
-  openTo: "Project work and ongoing collaboration"
-};
-```
+I build web apps, backend services and developer tools. My freelance work includes CRM integrations, Telegram bots and internal dashboards.
 
-Have a task in mind? I'd love to hear what you're working on.
+[Portfolio](https://dmytro.varunok.me/en/) · [Telegram](https://t.me/itsfiks) · [Email](mailto:dmytro@varunok.me)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![SQLite](https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white) ![WordPress](https://img.shields.io/badge/WordPress-21759B?style=flat-square&logo=wordpress&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
+## Merged contributions
 
-## What I can help with
+<img src="https://avatars.githubusercontent.com/u/28507035?s=64&amp;v=4" width="20" height="20" align="middle" alt="">&nbsp; **NestJS** · [PR #19098](https://github.com/nestjs/nest/pull/19098)<br>
+Fixed a startup race that let `app.listen()` open a port after `app.close()` returned.
 
-- Web apps and internal dashboards for everyday business operations.
-- APIs and integrations that connect your business tools.
-- Python scripts that automate repetitive tasks.
-- WordPress sites, custom features and fixes.
-- Docker deployment and support for existing applications.
+<img src="https://avatars.githubusercontent.com/u/7195757?s=64&amp;v=4" width="20" height="20" align="middle" alt="">&nbsp; **Grafana** · [PR #141220](https://github.com/grafana/grafana/pull/141220)<br>
+Stopped nested tables from reusing the cached column total for every group.
 
-## Let's connect
+<img src="https://avatars.githubusercontent.com/u/22377696?s=64&amp;v=4" width="20" height="20" align="middle" alt="">&nbsp; **Telegram for macOS** · [PR #5924](https://github.com/TelegramMessenger/telegram-macos/pull/5924)<br>
+Corrected the Stars payment preview to count each part of a split message.
 
-[✈️ Telegram](https://t.me/itsfiks) · [✉️ Email](mailto:dmytro@varunok.me) · [🌐 Portfolio](https://dmytro.varunok.me)
+[All merged contributions ↗](https://github.com/search?q=author%3Afiks9+is%3Apr+is%3Amerged+-user%3Afiks9&type=pullrequests)
+
+## Stack
+
+**Languages** · TypeScript, Python, Go, Swift<br>
+**Web** · Node.js, NestJS, React, Tailwind CSS<br>
+**Data & infrastructure** · PostgreSQL, SQLite, Docker, Linux, GitHub Actions
