@@ -1,7 +1,5 @@
 # Dmytro Varunok
 
-**Full-stack engineer** · Lviv, Ukraine
-
 I build web apps, backend services and developer tools. My freelance work includes CRM integrations, Telegram bots and internal dashboards.
 
 [Portfolio](https://dmytro.varunok.me/en/) · [Telegram](https://t.me/itsfiks) · [Email](mailto:dmytro@varunok.me)
