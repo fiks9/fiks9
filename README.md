@@ -9,6 +9,9 @@ I build web apps, backend services and developer tools. My freelance work includ
 <img src="https://avatars.githubusercontent.com/u/28507035?s=64&amp;v=4" width="21" height="21" align="top" alt="">&nbsp; **NestJS** · [PR #19098](https://github.com/nestjs/nest/pull/19098)<br>
 Fixed a startup race that let `app.listen()` open a port after `app.close()` returned.
 
+<img src="https://raw.githubusercontent.com/pingdotgg/t3code/b95bc45dd65726547ecbcd17350b8723741c7b80/assets/prod/t3-black-web-icon-192x192.png" width="21" height="21" align="top" alt="">&nbsp; **T3 Code** · [PR #68818](https://github.com/pingdotgg/t3code/pull/68818)<br>
+Prevented an extra turn when a parent agent canceled a remote task.
+
 <img src="https://avatars.githubusercontent.com/u/7195757?s=64&amp;v=4" width="21" height="21" align="top" alt="">&nbsp; **Grafana** · [PR #141220](https://github.com/grafana/grafana/pull/141220)<br>
 Stopped nested tables from reusing the cached column total for every group.
 
